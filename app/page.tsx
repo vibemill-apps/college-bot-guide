@@ -90,7 +90,7 @@ export default function Home() {
   return (
     <div className="flex flex-col h-screen bg-gradient-to-b from-indigo-50 to-white">
       {/* Header */}
-      <header className="flex items-center gap-3 px-5 py-4 bg-white border-b border-indigo-100 shadow-sm">
+      <header className="flex items-center gap-4 px-5 py-4 bg-white border-b border-indigo-100 shadow-sm">
         <div className="w-10 h-10 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold text-lg shadow">
           🧭
         </div>
