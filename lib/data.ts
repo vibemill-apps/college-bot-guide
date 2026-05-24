@@ -19,3 +19,4 @@ export const suggestedPrompts = [
   "How do I declare a major?",
 ];
 // hmm
+// nudge
