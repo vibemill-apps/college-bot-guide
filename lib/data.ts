@@ -18,3 +18,4 @@ export const suggestedPrompts = [
   "I'm stressed about choosing classes",
   "How do I declare a major?",
 ];
+// hmm
